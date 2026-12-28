@@ -140,6 +140,18 @@ const ProjectDetails = () => {
               </a>
             )}
 
+            {project.serverGithub && (
+              <a
+                href={project.serverGithub}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 bg-gray-900 hover:bg-black text-white px-6 py-3 rounded-xl font-semibold shadow-sm hover:shadow transition"
+              >
+                <FaGithub className="text-lg" />
+                <span>Server Repository</span>
+              </a>
+            )}
+
             <Link
               to="/resume"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:underline ml-auto"

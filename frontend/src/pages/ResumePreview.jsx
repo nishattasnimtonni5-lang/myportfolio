@@ -1,9 +1,8 @@
 import { Link } from "react-router-dom";
-import { HiArrowLeft, HiDocumentDownload, HiDocumentSearch } from "react-icons/hi";
+import { HiArrowLeft, HiDocumentDownload, HiDocumentSearch, HiExternalLink } from "react-icons/hi";
 import resumeImage from "../assets/resume-preview.jpg";
 
-// আসল resume PDF (Google Drive থেকে নেওয়া) public/ ফোল্ডারে আছে, তাই
-// ডাউনলোড বোতামে সরাসরি ফাইলটা ডাউনলোড হয় — কোনো Drive preview নয়।
+// Resume PDF is kept in public/ so every download button serves the same file.
 const RESUME_PDF = "/resume.pdf";
 const RESUME_FILE_NAME = "Nishat-Tasnim-Tonni-Resume.pdf";
 
@@ -37,7 +36,7 @@ const ResumePreview = () => {
             Nishat Tasnim <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-yellow-500">Tonni</span>
           </h1>
           <p className="text-sm sm:text-base text-slate-400">
-            Junior Full-Stack Developer — clickable preview of my resume.
+            Junior Full-Stack Web Developer — resume preview.
           </p>
         </div>
 
@@ -60,12 +59,14 @@ const ResumePreview = () => {
             <HiDocumentDownload className="text-lg" /> Download Resume (PDF)
           </a>
 
-          <Link
-            to="/resume"
+          <a
+            href={RESUME_PDF}
+            target="_blank"
+            rel="noreferrer"
             className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 border border-cyan-400/30 bg-cyan-400/10 px-6 py-3 rounded-xl hover:bg-cyan-400/20 transition"
           >
-            View detailed version <HiArrowLeft className="text-base rotate-180" />
-          </Link>
+            Open PDF in new tab <HiExternalLink className="text-base" />
+          </a>
         </div>
       </div>
     </main>

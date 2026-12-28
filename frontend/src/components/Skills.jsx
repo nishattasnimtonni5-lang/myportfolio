@@ -13,7 +13,8 @@ import {
   SiTailwindcss,
   SiBootstrap,
   SiMongodb,
-  SiFirebase,
+  SiMongoose,
+  SiDocker,
   SiVite,
   SiNextdotjs,
   SiPostman,
@@ -123,13 +124,13 @@ const skillsData = [
     description: "Collections, Documents, Query filters, Aggregations",
   },
   {
-    name: "Firebase",
+    name: "Mongoose",
     category: "backend",
-    icon: SiFirebase,
-    color: "text-amber-500",
-    bg: "bg-amber-50 border-amber-100",
-    level: "Comfortable",
-    description: "Authentication, Firestore database, Hosting",
+    icon: SiMongoose,
+    color: "text-red-600",
+    bg: "bg-red-50 border-red-100",
+    level: "Learning",
+    description: "Currently learning schemas, models, validation, and population with MongoDB",
   },
 
   // Tools & Deployment
@@ -157,8 +158,17 @@ const skillsData = [
     icon: SiPostman,
     color: "text-orange-500",
     bg: "bg-orange-50 border-orange-100",
-    level: "Comfortable",
-    description: "API testing, Request payloads, Header inspection",
+    level: "Learning",
+    description: "Currently learning API testing, request payloads, collections, and header inspection",
+  },
+  {
+    name: "Docker",
+    category: "tools",
+    icon: SiDocker,
+    color: "text-sky-600",
+    bg: "bg-sky-50 border-sky-100",
+    level: "Learning",
+    description: "Currently learning containers, images, and reproducible local environments",
   },
   {
     name: "Vercel & Netlify",
@@ -213,6 +223,15 @@ const Skills = () => {
         <p className="text-base sm:text-lg text-gray-600">
           The technologies, libraries, and developer tools I leverage to build fast, responsive, and delightful web applications.
         </p>
+
+        <p className="inline-flex flex-wrap items-center justify-center gap-1.5 text-sm text-amber-700 bg-amber-50 border border-amber-200 rounded-full px-4 py-1.5">
+          <span className="font-semibold">Currently learning:</span>
+          <span>Mongoose</span>
+          <span aria-hidden="true">·</span>
+          <span>Postman</span>
+          <span aria-hidden="true">·</span>
+          <span>Docker</span>
+        </p>
       </div>
 
       {/* Filter Tabs */}
@@ -255,6 +274,8 @@ const Skills = () => {
                         ? "bg-emerald-50 text-emerald-700 border-emerald-200"
                         : skill.level === "Proficient"
                         ? "bg-blue-50 text-blue-700 border-blue-200"
+                        : skill.level === "Learning"
+                        ? "bg-amber-50 text-amber-700 border-amber-200"
                         : "bg-purple-50 text-purple-700 border-purple-200"
                     }`}
                   >

@@ -26,7 +26,7 @@ const Navbar = () => {
       setScrolled(window.scrollY > 20);
 
       if (!isHomePage) {
-        setActive(location.pathname === "/resume" ? "resume" : "");
+        setActive(location.pathname === "/resume" || location.pathname === "/resume-preview" ? "resume" : "");
         return;
       }
 

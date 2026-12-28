@@ -123,13 +123,14 @@ const Footer = () => {
               </li>
             </ul>
 
-            <Link
-              to="/resume"
+            <a
+              href="/resume.pdf"
+              download="Nishat-Tasnim-Tonni-Resume.pdf"
               className="footer-gold-btn mt-5 inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold"
             >
               <HiOutlineDocumentText />
               Download resume
-            </Link>
+            </a>
           </div>
         </div>
 

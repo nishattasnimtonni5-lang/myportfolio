@@ -102,8 +102,7 @@ const AboutMe = () => {
             <div className="grid grid-cols-3 gap-3 pt-6 mt-6 border-t border-gray-100 text-center">
               <div className="p-2.5 bg-gray-50 rounded-xl">
                 <CountUp
-                  value={3}
-                  suffix="+"
+                  value={6}
                   className="block text-2xl font-black text-blue-600"
                 />
                 <span className="text-[11px] text-gray-500 font-medium">Demo Projects</span>
@@ -138,7 +137,7 @@ const AboutMe = () => {
               I am studying Mathematics at <strong>Dhaka Central University</strong>, where subjects like analysis and linear programming strengthen the way I approach complex problems. My programming journey grew through <strong>Programming Hero Batch 14</strong>, where I began turning my curiosity about the web into hands-on projects.
             </p>
             <p>
-              I am growing as a <strong>full-stack developer</strong> with <strong>Next.js</strong>, <strong>React</strong>, <strong>Node.js</strong>, and <strong>MongoDB</strong>. I especially enjoy taking an idea from a clear, responsive interface through to the backend logic that makes it work. I am curious, patient with tricky problems, and always ready to learn something new.
+              I am growing as a <strong>full-stack developer</strong> with <strong>Next.js</strong>, <strong>React</strong>, <strong>Node.js</strong>, and <strong>MongoDB</strong>. I especially enjoy taking an idea from a clear, responsive interface through to the backend logic that makes it work. I am currently learning <strong>Mongoose</strong>, <strong>Postman</strong>, and <strong>Docker</strong>, and I am curious, patient with tricky problems, and always ready to learn something new.
             </p>
             <p>
               Away from the screen, I enjoy <strong>gardening, painting, and travelling</strong>. They give me a chance to slow down, notice details, and come back to coding with a fresh perspective.

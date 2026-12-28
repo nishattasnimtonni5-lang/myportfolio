@@ -1,9 +1,88 @@
 import bazarDorImage from "../assets/projects/bazar-dor-overview.png";
 import assignmentFiveImage from "../assets/projects/assignment-5-overview.png";
 import fitlogImage from "../assets/projects/fitlog-overview.png";
+import mediFlowImage from "../assets/projects/mediflow-overview.jpg";
+import salonBookImage from "../assets/projects/salonbook-overview.jpg";
 import studioSpaceImage from "../assets/projects/studiospace-overview.jpg";
 
 const projects = [
+  {
+    id: 6,
+    title: "MediFlow",
+    category: "Healthcare & specialist booking platform",
+    description:
+      "A full-stack healthcare platform connecting patients with verified specialists for in-person and online consultations. Patients can compare guaranteed slots, pay securely, track live queues, manage prescriptions, and get AI-assisted guidance, while doctors and admins run schedules, consultations, verification, and analytics.",
+    live: "https://medi-flow-client.vercel.app/",
+    github: "https://github.com/nishattasnimtonni5-lang/MediFlow-client",
+    serverGithub: "https://github.com/nishattasnimtonni5-lang/MediFlow-server",
+    technologies: [
+      "Next.js 16 (App Router)",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "shadcn/ui + Base UI",
+      "Better Auth (MongoDB adapter)",
+      "Express 5 API",
+      "MongoDB + Mongoose",
+      "Stripe Payments",
+      "Google Gemini AI",
+      "Google Calendar + Meet",
+      "AES-256-GCM",
+    ],
+    challenges: [
+      "Preventing double-bookings under concurrent checkout with per-doctor/date MongoDB locks and transactions that cancel overlapping unpaid holds before confirming a slot.",
+      "Building a verified Stripe flow with raw-body webhook signatures, resumable pending checkouts, atomic appointment confirmation, and downloadable PDF invoices.",
+      "Coordinating a live hospital queue with per-doctor/date sync locks, atomic token status updates, and polling views that show the serving token, patients ahead, and estimated wait time.",
+      "Securing patient, specialist, and admin workspaces with Better Auth sessions, JWT-protected API routes, role checks, ownership validation, and AES-256-GCM encrypted Google Calendar tokens.",
+      "Adding a Gemini-powered AI Health Assistant with structured responses, rate limiting, verified-doctor recommendations, emergency symptom detection, and clear medical disclaimers.",
+    ],
+    future: [
+      "SMS and email visit reminders, plus push notifications for queue turns and rescheduling.",
+      "Multi-clinic scheduling with family profiles and insurance or corporate billing.",
+      "An in-call consultation room with secure chat and shared clinical notes.",
+      "Multilingual AI triage and full Bangla localisation for wider accessibility.",
+    ],
+    image: mediFlowImage,
+    featured: true,
+  },
+  {
+    id: 5,
+    title: "SalonBook",
+    category: "Salon appointment booking platform",
+    description:
+      "A full-stack salon booking platform where clients browse services and offers, schedule appointments, pay securely with Stripe, and track their bookings. Admins manage services, offers, appointments, users, reports, and transactions from a dedicated dashboard.",
+    live: "https://salon-book-a-06.vercel.app/",
+    github: "https://github.com/nishattasnimtonni5-lang/SalonBook",
+    serverGithub: "https://github.com/nishattasnimtonni5-lang/SalonBook-server",
+    technologies: [
+      "Next.js 16 (App Router)",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "shadcn/ui + Base UI",
+      "Better Auth (MongoDB adapter)",
+      "Express 5 API",
+      "MongoDB",
+      "Stripe Checkout",
+      "JWT",
+      "Nodemailer",
+      "ImgBB",
+    ],
+    challenges: [
+      "Modelling services, appointments, offers, reports, and transactions in MongoDB so the customer and admin dashboards always stay in sync.",
+      "Separating customer and admin access with Better Auth roles, protected Next.js route handlers, and short-lived JWTs on the Express API.",
+      "Integrating Stripe Checkout with a signature-verified, idempotent webhook that only marks a booking paid after payment is confirmed and records each transaction once.",
+      "Keeping booking states consistent with guarded status transitions, single-owner cancellation checks, time-slot conflict detection, and blocked-user enforcement.",
+    ],
+    future: [
+      "Real-time availability with calendar sync so customers only see open time slots.",
+      "Automated email and SMS appointment reminders, plus self-service rescheduling.",
+      "Refund and payout workflows for cancelled or completed paid bookings.",
+      "Verified service reviews, ratings, and stylist profiles.",
+    ],
+    image: salonBookImage,
+    featured: true,
+  },
   {
     id: 4,
     title: "StudioSpace",
