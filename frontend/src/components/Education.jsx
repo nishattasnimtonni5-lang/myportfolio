@@ -3,8 +3,8 @@ import {
   HiOutlineBookOpen,
   HiOutlineCalendar,
   HiOutlineLocationMarker,
-  HiOutlineBadgeCheck,
 } from "react-icons/hi";
+import courseLogo from "../assets/programming-hero-logo.jpg";
 
 const educationHistory = [
   {
@@ -141,9 +141,11 @@ const Education = () => {
             className="w-full bg-white rounded-2xl border border-amber-200/80 p-6 sm:p-8 shadow-xs hover:border-amber-300 hover:shadow-md transition-all"
           >
             <div className="flex items-start justify-between gap-3">
-              <div className="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
-                <HiOutlineBadgeCheck className="text-xl" />
-              </div>
+              <img
+                src={courseLogo}
+                alt="AI-Driven Full Stack Web Engineering with Programming Hero logo"
+                className="w-16 h-16 rounded-xl object-cover border border-amber-200/80 shadow-sm"
+              />
               <span className="text-xs font-bold text-amber-700 bg-amber-50/80 border border-amber-200 px-2.5 py-1 rounded">
                 {cert.year}
               </span>
