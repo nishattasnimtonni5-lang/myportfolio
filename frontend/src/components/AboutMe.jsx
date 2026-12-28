@@ -82,10 +82,55 @@ const AboutMe = () => {
           ))}
         </div>
 
-        {/* Profile Card on the left, CTA Buttons on the right */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-2">
-          <div className="lg:col-span-6">
-            <div className="relative bg-white rounded-2xl border border-gray-200/90 p-6 sm:p-8 shadow-sm">
+        {/* Profile Card centered with side highlights, CTA Buttons below in one row */}
+        <div className="pt-2">
+          <div className="relative mx-auto max-w-6xl">
+            {/* Left side feature cards (desktop only) */}
+            <div className="pointer-events-none absolute left-0 top-1/2 hidden w-56 -translate-y-1/2 flex-col gap-4 xl:flex">
+              <div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-4 flex items-start gap-3">
+                <div className="w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                  <FaLaptopCode />
+                </div>
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Frontend</p>
+                  <p className="text-sm font-bold text-gray-800">Next.js &amp; React</p>
+                </div>
+              </div>
+              <div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-4 flex items-start gap-3">
+                <div className="w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                  <HiOutlineCheckCircle />
+                </div>
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Backend</p>
+                  <p className="text-sm font-bold text-gray-800">Node.js &amp; MongoDB</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Right side feature cards (desktop only) */}
+            <div className="pointer-events-none absolute right-0 top-1/2 hidden w-56 -translate-y-1/2 flex-col gap-4 xl:flex">
+              <div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-4 flex items-start gap-3">
+                <div className="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                  <HiOutlineSparkles />
+                </div>
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Currently Learning</p>
+                  <p className="text-sm font-bold text-gray-800">Mongoose · Postman · Docker</p>
+                </div>
+              </div>
+              <div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-4 flex items-start gap-3">
+                <div className="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                  <HiOutlineBriefcase />
+                </div>
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Available For</p>
+                  <p className="text-sm font-bold text-gray-800">Remote Internship / Junior Roles</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Profile Card */}
+            <div className="relative z-10 w-full max-w-xl mx-auto bg-white rounded-2xl border border-gray-200/90 p-6 sm:p-8 shadow-sm">
               {/* Ambient Accent Glow */}
               <div className="w-24 h-24 bg-blue-500/10 rounded-full blur-2xl absolute -top-4 -right-4 -z-10"></div>
 
@@ -160,8 +205,8 @@ const AboutMe = () => {
             </div>
           </div>
 
-          {/* CTA Buttons */}
-          <div className="lg:col-span-6 flex flex-wrap items-center gap-4 lg:justify-end">
+          {/* CTA Buttons below the card in one row */}
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link
               to="/resume"
               className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-semibold shadow-md shadow-blue-500/20 transition-all duration-300"
